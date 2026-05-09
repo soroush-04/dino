@@ -1,0 +1,1 @@
+// Main game logic: canvas, animation loop, jump, obstacles, score

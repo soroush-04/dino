@@ -1,0 +1,1 @@
+// Displays score, best score, start/restart button
